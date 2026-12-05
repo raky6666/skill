@@ -15282,7 +15282,7 @@ python tools/skill_validator.py to-prompt skills/agent-team
 <!-- clawhub-sync-start -->
 ## ClawHub (Skill Registry)
 
-Latest commit: `eadedbf`
+Latest commit: `f583355`
 
 ### Packages
 
